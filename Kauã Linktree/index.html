@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kauã Velasco | Linktree</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/WhatsApp Image 2025-09-15 at 20.56.26.jpeg">
+    <script src="https://kit.fontawesome.com/67dd47da3f.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #075985 0%, #0ea5e9 50%, #fde047 100%);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+            margin: 0;
+        }
+
+        .sun-glow {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(253, 224, 71, 0.4) 0%, rgba(253, 224, 71, 0) 70%);
+            filter: blur(40px);
+            z-index: 1;
+            animation: drift 15s ease-in-out infinite alternate;
+        }
+
+        .water-glow {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(34, 211, 238, 0.3) 0%, rgba(34, 211, 238, 0) 70%);
+            filter: blur(30px);
+            z-index: 1;
+            animation: drift 12s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes drift {
+            from { transform: translate(0, 0) scale(1); }
+            to { transform: translate(40px, 60px) scale(1.2); }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 3px;
+            background-color: #fde047;
+            margin-left: 4px;
+            animation: blink 0.8s step-end infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        .btn-beach {
+            background: rgba(255, 255, 255, 0.9);
+            color: #0369a1;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-beach:hover {
+            transform: scale(1.03) translateY(-3px);
+            background: #fff;
+            color: #0ea5e9;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center p-4">
+
+    <div class="sun-glow w-96 h-96 -top-20 -right-20"></div>
+    <div class="water-glow w-80 h-80 -bottom-10 -left-10"></div>
+    <div class="water-glow w-64 h-64 top-1/2 left-1/4"></div>
+
+    <div class="relative z-10 w-full max-w-md glass-card rounded-[2.5rem] p-8 md:p-10 flex flex-col items-center">
+        
+        <div class="relative mb-4 md:mb-6">
+            <div class="absolute inset-0 bg-yellow-300 rounded-full blur-md opacity-50 animate-pulse"></div>
+            <div class="relative w-24 h-24 md:w-28 md:h-28 rounded-full border-4 border-white overflow-hidden shadow-xl">
+                <img src="img/WhatsApp Image 2025-09-15 at 20.56.26.jpeg" alt="Perfil" class="w-full h-full object-cover">
+            </div>
+        </div>
+
+        <div class="text-center mb-8 md:mb-10">
+            <h1 class="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-2">Kauã Velasco</h1>
+            <div class="h-6 flex items-center justify-center">
+                <span id="typed-text" class="text-sky-100 font-medium text-lg"></span>
+                <span id="cursor" class="cursor h-5"></span>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-3 md:gap-4 w-full">
+            <a href="https://www.instagram.com/xdpdev" target="_blank" class="btn-beach flex items-center p-3 md:p-4 rounded-2xl font-bold group">
+                <span class="w-10 h-10 flex items-center justify-center bg-sky-100 rounded-xl mr-4 group-hover:rotate-12 transition-transform">
+                    <i class="fab fa-instagram text-xl"></i>
+                </span>
+                Instagram
+            </a>
+
+            <a href="https://github.com/kauavelasco" target="_blank" class="btn-beach flex items-center p-3 md:p-4 rounded-2xl font-bold group">
+                <span class="w-10 h-10 flex items-center justify-center bg-sky-100 rounded-xl mr-4 group-hover:rotate-12 transition-transform">
+                    <i class="fab fa-github text-xl"></i>
+                </span>
+                GitHub
+            </a>
+
+            <a href="https://www.tiktok.com/@xdp_dev" target="_blank" class="btn-beach flex items-center p-3 md:p-4 rounded-2xl font-bold group">
+                <span class="w-10 h-10 flex items-center justify-center bg-sky-100 rounded-xl mr-4 group-hover:rotate-12 transition-transform">
+                    <i class="fab fa-tiktok text-xl"></i>
+                </span>
+                TikTok
+            </a>
+        </div>
+
+        <footer class="mt-8 md:mt-12 text-sky-200 text-xs font-light tracking-widest uppercase">
+            Made by 🌊 xdpdev
+        </footer>
+    </div>
+
+    <script>
+        const texts = [
+            "Fullstack Developer.",
+            "Building digital waves.",
+            "Tech enthusiast.",
+        ];
+
+        let textIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typedTextSpan = document.getElementById("typed-text");
+        const typingSpeed = 100;
+        const erasingSpeed = 50;
+        const newTextDelay = 2000;
+
+        function type() {
+            const currentText = texts[textIndex];
+            
+            if (isDeleting) {
+                typedTextSpan.textContent = currentText.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typedTextSpan.textContent = currentText.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let delay = isDeleting ? erasingSpeed : typingSpeed;
+
+            if (!isDeleting && charIndex === currentText.length) {
+                delay = newTextDelay;
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                textIndex = (textIndex + 1) % texts.length;
+                delay = 500;
+            }
+
+            setTimeout(type, delay);
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(type, 1000);
+        });
+    </script>
+</body>
+</html>
